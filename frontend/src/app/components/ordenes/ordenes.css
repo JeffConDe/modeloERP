@@ -1,0 +1,155 @@
+.erp-container {
+  padding: 24px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.erp-header {
+  margin-bottom: 24px;
+  border-bottom: 2px solid #dee2e6;
+  padding-bottom: 12px;
+}
+
+.erp-header h2 {
+  margin: 0;
+  color: #212529;
+}
+
+.erp-header p {
+  margin: 4px 0 0 0;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+.erp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 24px;
+}
+
+.panel-maestro, .panel-detalle {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border: 1px solid #e9ecef;
+}
+
+.listado-tarjetas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 65vh;
+  overflow-y: auto;
+}
+
+.tarjeta-orden {
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tarjeta-orden:hover {
+  border-color: #0d6efd;
+  background-color: #f1f7ff;
+}
+
+.tarjeta-orden.activa {
+  border-color: #0d6efd;
+  background-color: #e7f1ff;
+  box-shadow: 0 0 0 2px rgba(13,110,253,0.15);
+}
+
+.tarjeta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.id-orden {
+  font-weight: bold;
+  color: #0d6efd;
+}
+
+.estado-tag {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.estado-pendiente { background-color: #fff3cd; color: #856404; }
+
+.proveedor-txt, .fecha-txt {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #495057;
+}
+
+.tarjeta-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  border-top: 1px dashed #dee2e6;
+  padding-top: 8px;
+}
+
+.total-valor {
+  font-weight: bold;
+  color: #198754;
+}
+
+/* TABLA DE DETALLES */
+.detalle-header {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.tabla-detalles {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.tabla-detalles th {
+  background-color: #f8f9fa;
+  color: #495057;
+  padding: 10px;
+  text-align: left;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.tabla-detalles td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  color: #212529;
+}
+
+.txt-centro { text-align: center; }
+.txt-derecha { text-align: right; }
+
+.resumen-detalle {
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #dee2e6;
+}
+
+.total-final {
+  font-size: 18px;
+  font-weight: bold;
+  color: #198754;
+  display: flex;
+  justify-content: space-between;
+}
+
+.no-data {
+  text-align: center;
+  color: #6c757d;
+  padding: 40px 0;
+}
